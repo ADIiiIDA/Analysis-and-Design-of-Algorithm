@@ -1,0 +1,20 @@
+ARRAY QUALITY ANALYSIS REPORT
+Array Size: 200000
+Unique Elements: 157359
+Duplicate Elements: 42641
+Duplicate Percentage: 21.32%
+Minimum Value: 0
+Maximum Value: 399998
+Mean Value: 199872.51
+
+Histogram Buckets:
+Bucket 0: 20153
+Bucket 1: 19945
+Bucket 2: 20076
+Bucket 3: 19865
+Bucket 4: 19882
+Bucket 5: 20072
+Bucket 6: 20165
+Bucket 7: 19879
+Bucket 8: 19969
+Bucket 9: 19994
